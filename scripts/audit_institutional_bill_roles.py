@@ -52,8 +52,10 @@ def report_offline(root=ROOT):
     links=load(root,"archive/bills/proposer_memberships.json")
     manifest=load(root,"exports/analyzer/manifest.json")
     by_id={str(x["internal_number"]):x for x in bills}
-    if len(by_id)!=len(bills) or len(bills)!=3394:
-        raise ValueError("Unexpected bill source baseline")
+    if len(by_id)!=len(bills):
+        raise ValueError("Duplicate canonical bill identifier")
+    if len(bills)!=manifest["datasets"]["bills"]["rows"]:
+        raise ValueError("Bill source/export row count mismatch")
     expected=set(EXPECTED)
     if any(x not in by_id for x in expected):
         raise ValueError("Missing institutional exception bill")
@@ -85,7 +87,12 @@ def report_offline(root=ROOT):
         raise ValueError("Quarantine does not reproduce each 44 original link in original order")
     member_file=root/manifest["datasets"]["bill_proposers_member_only"]["path"]
     member_rows=[json.loads(s) for s in member_file.read_text(encoding="utf-8").splitlines() if s.strip()]
-    if len(member_rows)!=11377 or len(links)!=11421 or any(str(x["internal_number"]) in expected for x in member_rows):
+    expected_members=[x for x in links if member_type(by_id[str(x["internal_number"])])["both_prove_member"]]
+    full_info=manifest["datasets"]["bill_proposers"]
+    full_rows=[json.loads(s) for s in (root/full_info["path"]).read_text(encoding="utf-8").splitlines() if s.strip()]
+    if full_rows!=links or len(links)!=full_info["rows"]:
+        raise ValueError("Source relationship export does not reproduce original rows")
+    if member_rows!=expected_members or len(member_rows)!=manifest["datasets"]["bill_proposers_member_only"]["rows"] or len(links)!=len(member_rows)+len(raw_quarantine):
         raise ValueError("Member proposer view leaked institutional relationships")
     cases=[]
     for k,(actor,n) in EXPECTED.items():
