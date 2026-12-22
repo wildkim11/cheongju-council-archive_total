@@ -1,6 +1,6 @@
 {
   "schema": "cheongju-council-archive-analyzer-export/0.1",
-  "generated_at": "2026-12-22T17:47:51.330420+09:00",
+  "generated_at": "2026-12-22T18:07:49.971692+09:00",
   "datasets": {
     "people": {
       "rows": 435,
@@ -58,19 +58,19 @@
       "sha256": "d952e34cfef2a3da92c07cb06c224f59dc09fbb1b9ae3213e8865fae13ae255c"
     },
     "five_minute_speeches": {
-      "rows": 606,
+      "rows": 626,
       "path": "exports/analyzer/five_minute_speeches.jsonl",
-      "sha256": "624aba48fc71bc410be96b845f355307566d9f29959430d13dbdb5d27a338beb"
+      "sha256": "3f741a1a740c33727cadb05c5389c7150fecb5b3544b43e5440702da7f2bd571"
     },
     "city_questions": {
       "rows": 85,
       "path": "exports/analyzer/city_questions.jsonl",
-      "sha256": "e042e37757aeaa0bd9e2e3a0deab80fbac7a2a17d1538a0f9f1f8d96425b24ed"
+      "sha256": "76547b432bdb25ecb451e236127d75e5ff902215b1e0351d02b34935638a1b9a"
     },
     "written_questions": {
       "rows": 16,
       "path": "exports/analyzer/written_questions.jsonl",
-      "sha256": "6ad7999be47972913bee0840e5f7acd9505239ec0b4eb8a8fbc5bed7437417ff"
+      "sha256": "690032267ec9c89a65f6c33ddd58f081883ffd8bb5d9e8085cc82847ad681f66"
     },
     "suggestions_resolutions": {
       "rows": 72,
