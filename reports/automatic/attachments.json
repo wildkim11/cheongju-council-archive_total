@@ -16833,12 +16833,22 @@
     "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17032": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "71181b089d6940f08f77583c3591e50dd6086dbefd8f21d6f073e215363155ab",
+    "bytes": 282720,
+    "path": "archive/attachments/71181b089d6940f08f77583c3591e50dd6086dbefd8f21d6f073e215363155ab.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17024": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "0f36f1fd5ac3e2454330426d7e9564c4105164918e0d6ebe7c2bf7d14e6bc449",
+    "bytes": 6990269,
+    "path": "archive/attachments/0f36f1fd5ac3e2454330426d7e9564c4105164918e0d6ebe7c2bf7d14e6bc449.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17016": {
     "status": "blocked",
@@ -16848,35 +16858,75 @@
     "error": "attachment exceeds per-file archive limit"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17017": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "cf35228d262da2ca072395ef7e2fe60100410d8461f617915500f4a33b4ff2a1",
+    "bytes": 7813912,
+    "path": "archive/attachments/cf35228d262da2ca072395ef7e2fe60100410d8461f617915500f4a33b4ff2a1.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17018": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "f42e5a94b2a722eaa2611463d6f9b69d4dc96c17b7de2a4c917e0feac2e0c31a",
+    "bytes": 3745453,
+    "path": "archive/attachments/f42e5a94b2a722eaa2611463d6f9b69d4dc96c17b7de2a4c917e0feac2e0c31a.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17019": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "010292591a3e4a0284f3d7ebfac10c375628dec46041f68d3cfd1a0f9f1197a5",
+    "bytes": 3149325,
+    "path": "archive/attachments/010292591a3e4a0284f3d7ebfac10c375628dec46041f68d3cfd1a0f9f1197a5.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17020": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "71222496893b24367cc4d22b75a5c6e72c64017d183cf0ecef687dad7b64e9e3",
+    "bytes": 3758311,
+    "path": "archive/attachments/71222496893b24367cc4d22b75a5c6e72c64017d183cf0ecef687dad7b64e9e3.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17021": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "240cbd7cd24b6b0f9e7ed75f8ca88fcfdb0e6da71575a58272fed73dae402193",
+    "bytes": 2669273,
+    "path": "archive/attachments/240cbd7cd24b6b0f9e7ed75f8ca88fcfdb0e6da71575a58272fed73dae402193.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17022": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "522aff7436e4ece88c013b16a03f246b34cee1059601753b4cced92cd83da775",
+    "bytes": 2570135,
+    "path": "archive/attachments/522aff7436e4ece88c013b16a03f246b34cee1059601753b4cced92cd83da775.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17028": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "e73419ad70d67ec4529f500a183db6766c97a9ef40e06494f6c9ed04cf8a9738",
+    "bytes": 7877306,
+    "path": "archive/attachments/e73419ad70d67ec4529f500a183db6766c97a9ef40e06494f6c9ed04cf8a9738.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   },
   "https://council.cheongju.go.kr/gtb_download.php?gtid=notice&fid=17033": {
-    "status": "pending",
-    "attempts": 0
+    "status": "downloaded",
+    "attempts": 1,
+    "sha256": "01123cc4f9bc2a0515398e1dd45bb11fddde56397fa80d898011f233d3ace049",
+    "bytes": 7655880,
+    "path": "archive/attachments/01123cc4f9bc2a0515398e1dd45bb11fddde56397fa80d898011f233d3ace049.bin",
+    "checked_at": "2026-12-22T23:09:38.795473+00:00",
+    "container_header": "jpeg_header"
   }
 }

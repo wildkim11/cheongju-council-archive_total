@@ -1,41 +1,19 @@
 {
-  "family": "media",
-  "started_at": "2026-12-22T22:44:09.752748+00:00",
+  "family": "attachments",
+  "started_at": "2026-12-22T23:08:08.884473+00:00",
   "status": "PASS",
   "published": true,
   "collection": {
-    "suggestion_resolution": {
-      "listed": 73,
-      "details_checked": 40,
-      "saved": 73,
-      "review_priority_ids": [],
-      "missing_saved_ids_retained": []
-    },
-    "press": {
-      "listed": 942,
-      "details_checked": 40,
-      "saved": 942,
-      "review_priority_ids": [],
-      "missing_saved_ids_retained": []
-    },
-    "debate": {
-      "listed": 20,
-      "details_checked": 20,
-      "saved": 20,
-      "review_priority_ids": [],
-      "missing_saved_ids_retained": []
-    },
-    "photo": {
-      "checked_at": "2026-12-23T07:48:07.403703+09:00",
-      "records": 6705,
-      "min_date": "2014-07-01",
-      "max_date": "2026-12-22",
-      "binary_files_mirrored": 0
-    }
+    "queued": 1921,
+    "attempted": 10,
+    "downloaded_total": 1744,
+    "failed_total": 1,
+    "blocked_total": 176,
+    "pending_total": 0
   },
   "qa": {
     "scope": "offline stored snapshot (not a fresh official-site inventory)",
-    "checked_at_utc": "2026-12-22T22:57:06.599435+00:00",
+    "checked_at_utc": "2026-12-22T23:11:15.731729+00:00",
     "status": "PASS",
     "source_rows": 2353,
     "source_files_checked": 2353,
@@ -329,18 +307,18 @@
       "schema": "cheongju-attachment-download-audit/1",
       "status": "PASS",
       "queue_present": true,
-      "source_queue_sha256": "2068ea601b28bf9aca17dd5423eaa078a92b63599de8c018c2cc5e11a2eb057e",
+      "source_queue_sha256": "368d3418f3ba9e2f8295459239ae62c38779d8bf1331d775d4e88398a2a8b2d2",
       "queued_urls": 1921,
       "status_counts": {
-        "downloaded": 1734,
+        "downloaded": 1744,
         "failed": 1,
-        "pending": 10,
+        "pending": 0,
         "blocked": 176
       },
-      "verified_downloaded_urls": 1734,
-      "unique_verified_files": 1725,
-      "unique_verified_bytes": 5768813540,
-      "remaining_unverified_urls": 187,
+      "verified_downloaded_urls": 1744,
+      "unique_verified_files": 1735,
+      "unique_verified_bytes": 5815326124,
+      "remaining_unverified_urls": 177,
       "download_queue_complete": false,
       "held_records": 0,
       "held": [],
@@ -7964,6 +7942,56 @@
           "bytes": 445169,
           "container_header": "jpeg_header",
           "path": "archive/attachments/3519421c4302d84f97911420ac3eb6193a91f1d7f3c079e87b8cfabc5026d0d8.bin"
+        },
+        "cf35228d262da2ca072395ef7e2fe60100410d8461f617915500f4a33b4ff2a1": {
+          "bytes": 7813912,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/cf35228d262da2ca072395ef7e2fe60100410d8461f617915500f4a33b4ff2a1.bin"
+        },
+        "f42e5a94b2a722eaa2611463d6f9b69d4dc96c17b7de2a4c917e0feac2e0c31a": {
+          "bytes": 3745453,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/f42e5a94b2a722eaa2611463d6f9b69d4dc96c17b7de2a4c917e0feac2e0c31a.bin"
+        },
+        "010292591a3e4a0284f3d7ebfac10c375628dec46041f68d3cfd1a0f9f1197a5": {
+          "bytes": 3149325,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/010292591a3e4a0284f3d7ebfac10c375628dec46041f68d3cfd1a0f9f1197a5.bin"
+        },
+        "71222496893b24367cc4d22b75a5c6e72c64017d183cf0ecef687dad7b64e9e3": {
+          "bytes": 3758311,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/71222496893b24367cc4d22b75a5c6e72c64017d183cf0ecef687dad7b64e9e3.bin"
+        },
+        "240cbd7cd24b6b0f9e7ed75f8ca88fcfdb0e6da71575a58272fed73dae402193": {
+          "bytes": 2669273,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/240cbd7cd24b6b0f9e7ed75f8ca88fcfdb0e6da71575a58272fed73dae402193.bin"
+        },
+        "522aff7436e4ece88c013b16a03f246b34cee1059601753b4cced92cd83da775": {
+          "bytes": 2570135,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/522aff7436e4ece88c013b16a03f246b34cee1059601753b4cced92cd83da775.bin"
+        },
+        "0f36f1fd5ac3e2454330426d7e9564c4105164918e0d6ebe7c2bf7d14e6bc449": {
+          "bytes": 6990269,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/0f36f1fd5ac3e2454330426d7e9564c4105164918e0d6ebe7c2bf7d14e6bc449.bin"
+        },
+        "e73419ad70d67ec4529f500a183db6766c97a9ef40e06494f6c9ed04cf8a9738": {
+          "bytes": 7877306,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/e73419ad70d67ec4529f500a183db6766c97a9ef40e06494f6c9ed04cf8a9738.bin"
+        },
+        "71181b089d6940f08f77583c3591e50dd6086dbefd8f21d6f073e215363155ab": {
+          "bytes": 282720,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/71181b089d6940f08f77583c3591e50dd6086dbefd8f21d6f073e215363155ab.bin"
+        },
+        "01123cc4f9bc2a0515398e1dd45bb11fddde56397fa80d898011f233d3ace049": {
+          "bytes": 7655880,
+          "container_header": "jpeg_header",
+          "path": "archive/attachments/01123cc4f9bc2a0515398e1dd45bb11fddde56397fa80d898011f233d3ace049.bin"
         },
         "ca8ac4551e37c2c66d1fa7aec163df8f26c12efb0b85c8bccd26ac856e5a4f0c": {
           "bytes": 15872,
@@ -440679,6 +440707,6 @@
   },
   "transaction": {
     "status": "committed",
-    "changed_files": 1065
+    "changed_files": 16
   }
 }
