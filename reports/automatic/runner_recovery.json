@@ -1,7 +1,7 @@
 {
-  "attempt_day": "2026-11-17",
-  "last_reserved_at": "2026-11-16T21:59:52.228385+00:00",
-  "next_retry_at": "2026-11-16T22:59:52.228385+00:00",
+  "attempt_day": "2026-12-22",
+  "last_reserved_at": "2026-12-22T07:31:26.342525+00:00",
+  "next_retry_at": "2026-12-22T08:31:26.342525+00:00",
   "pending_targets": [
     "bills",
     "activities",
@@ -128,6 +128,21 @@
       "reserved_at": "2026-11-16T21:59:52.228385+00:00",
       "source_run_attempt": 1,
       "source_run_id": 43962542317,
+      "targets": [
+        "bills",
+        "activities",
+        "people",
+        "groups",
+        "media",
+        "attachments"
+      ]
+    },
+    {
+      "failed_cycle_started_at": "2026-12-22T02:34:00+00:00",
+      "recovery_kind": "not_started",
+      "reserved_at": "2026-12-22T07:31:26.342525+00:00",
+      "source_run_attempt": 1,
+      "source_run_id": 50955139924,
       "targets": [
         "bills",
         "activities",
