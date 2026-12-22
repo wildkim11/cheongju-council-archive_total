@@ -143,7 +143,8 @@ jobs:
     if: needs.gate.outputs.run == 'true'
     permissions:
       contents: write
-    runs-on: macos-latest
+    # Avoid ARM hosted-runner capacity failures while retaining macOS TLS behaviour.
+    runs-on: macos-15-intel
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
