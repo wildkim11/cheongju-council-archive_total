@@ -1,19 +1,16 @@
 {
-  "family": "attachments",
-  "started_at": "2026-12-22T10:37:22.923242+00:00",
+  "family": "bills",
+  "started_at": "2026-12-22T22:11:00.666895+00:00",
   "status": "PASS",
   "published": true,
   "collection": {
-    "queued": 1921,
-    "attempted": 1,
-    "downloaded_total": 1734,
-    "failed_total": 1,
-    "blocked_total": 176,
-    "pending_total": 10
+    "listed": 3395,
+    "details_checked": 40,
+    "roster_changes_for_review": 0
   },
   "qa": {
     "scope": "offline stored snapshot (not a fresh official-site inventory)",
-    "checked_at_utc": "2026-12-22T10:40:12.230532+00:00",
+    "checked_at_utc": "2026-12-22T22:16:36.610292+00:00",
     "status": "PASS",
     "source_rows": 2353,
     "source_files_checked": 2353,
@@ -440657,6 +440654,6 @@
   },
   "transaction": {
     "status": "committed",
-    "changed_files": 5
+    "changed_files": 363
   }
 }

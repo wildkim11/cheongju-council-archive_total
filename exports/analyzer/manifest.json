@@ -1,6 +1,6 @@
 {
   "schema": "cheongju-council-archive-analyzer-export/0.1",
-  "generated_at": "2026-12-22T19:40:11.098583+09:00",
+  "generated_at": "2026-12-23T07:16:35.763881+09:00",
   "datasets": {
     "people": {
       "rows": 435,
@@ -95,12 +95,12 @@
     "bills": {
       "rows": 3395,
       "path": "exports/analyzer/bills.jsonl",
-      "sha256": "c66783d35d0789f122db07d89a9efe4df258950eb9303ab7a088ff6ebda0c1ce"
+      "sha256": "20b1620a9955c7acac3d11e40b694957c364ec80ddf8226e2917ebb4dda08a03"
     },
     "bill_proposers": {
       "rows": 11421,
       "path": "exports/analyzer/bill_proposers.jsonl",
-      "sha256": "e322e4c797cd2706c5a413823ab9bb37cd3354c5c2642b33bfa1df1122e069ac"
+      "sha256": "bff7ba040232ef1a21c72d3287609779d3d956c4abb55a4f921aabe50b8c9f14"
     },
     "meetings": {
       "rows": 2353,
@@ -115,12 +115,12 @@
     "bill_proposers_member_only": {
       "rows": 11377,
       "path": "exports/analyzer/bill_proposers_member_only.jsonl",
-      "sha256": "1a06464dc7cf209934467562bac9960d9bff43b69a773c8a44beec763fa7e646"
+      "sha256": "d51231c1e0327390106742740e6649138702e3abfda6df53728fba32f6696279"
     },
     "bill_proposers_institutional_type_quarantine": {
       "rows": 44,
       "path": "exports/analyzer/bill_proposers_institutional_type_quarantine.jsonl",
-      "sha256": "917895495054ec2952f95491af81297127063fac5a049ea2838eff1ffb425a36"
+      "sha256": "d44b7bf360c3f057c4e74b137c7ff60991c43b214ff40cf8ea30d65ae68bffe2"
     }
   },
   "principles": {
