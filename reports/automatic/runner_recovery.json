@@ -1,11 +1,14 @@
 {
   "attempt_day": "2026-12-23",
-  "last_reserved_at": "2026-12-22T16:49:39.522806+00:00",
-  "next_retry_at": "2026-12-22T17:49:39.522806+00:00",
+  "last_reserved_at": "2026-12-22T22:00:14.490454+00:00",
+  "next_retry_at": "2026-12-23T00:00:14.490454+00:00",
   "pending_targets": [
     "bills",
+    "activities",
     "people",
-    "groups"
+    "groups",
+    "media",
+    "attachments"
   ],
   "reservations": [
     {
@@ -160,8 +163,23 @@
         "people",
         "groups"
       ]
+    },
+    {
+      "failed_cycle_started_at": "2026-12-22T16:49:24+00:00",
+      "recovery_kind": "not_started",
+      "reserved_at": "2026-12-22T22:00:14.490454+00:00",
+      "source_run_attempt": 1,
+      "source_run_id": 51114485857,
+      "targets": [
+        "bills",
+        "activities",
+        "people",
+        "groups",
+        "media",
+        "attachments"
+      ]
     }
   ],
-  "retry_attempts_today": 1,
+  "retry_attempts_today": 2,
   "schema": "cheongju-runner-recovery/1"
 }
