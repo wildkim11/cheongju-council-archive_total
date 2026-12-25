@@ -1,0 +1,47 @@
+name: V97 input preparation pilot
+on:
+  push:
+    branches: [feature/v97-analysis-automation]
+    paths:
+      - .github/workflows/v97-input-pilot.yml
+      - scripts/v97_prepare_inputs.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+            indexes/integrated
+            archive/meetings/cheongju_integrated
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/v97_prepare_inputs.py --work-dir pilot --limit 100
+      - name: Validate input contract
+        run: |
+          python - <<'PY'
+          import json, hashlib, pathlib, subprocess
+          p=pathlib.Path("pilot")
+          batch=json.loads((p/"batch.json").read_text())
+          assert len(batch)==100
+          assert len({x["id"] for x in batch})==100
+          for x in batch:
+              d=json.loads((p/"raw"/(x["id"]+".json")).read_text())
+              b=d["content"].encode()
+              assert hashlib.sha256(b).hexdigest()==x["sha256"]
+              assert d["sha"]==subprocess.check_output(["git","rev-parse","HEAD:"+x["path"]],text=True).strip()
+              assert d["path"]==x["path"]
+              assert all(x.get(k) for k in ("committee","short_title","official_url","date","term"))
+          print("Validated 100 inputs against committed Git blob identities")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v97-input-pilot
+          path: pilot/
