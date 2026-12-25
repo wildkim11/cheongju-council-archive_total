@@ -1,0 +1,32 @@
+name: V97 source integrity pilot
+on:
+  push:
+    branches: [feature/v97-analysis-automation]
+    paths:
+      - scripts/v97_source_pilot.py
+      - .github/workflows/v97-source-pilot.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+            indexes/integrated
+            archive/meetings/cheongju_integrated
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/v97_source_pilot.py --limit 10
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v97-source-pilot
+          path: v97-pilot.json
+          if-no-files-found: error
